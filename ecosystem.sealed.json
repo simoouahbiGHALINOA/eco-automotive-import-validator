@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-automotive-import-validator",
+  "iv": "okyAjM_VPGSR3eJS",
+  "authTag": "vGYrVhoLHm-FhkmBXIKpWQ",
+  "ciphertext": "SXr9T9qeJyer5JUPMn8w8tVvtqwsMUy6zsFU3fFlfPWpyVJQ57zyikrHBg_5SQXM99yfz9uEPILOXBDdY8uOKQDUZ2w3jXrLuRnWp1sv6FDvgFaxzAkZQ7zKNMVJFXXFO7AXBDegt-tcLxlS9XLhsO_fR8zd9ffosGPAq4zRtBseu2cO--XfQt-QHNLnWEDCgH2dZ7qe-DNZ22zJJ0xVNKVY4-bPkenKDANVKyxbplTSHhFTPWtbJkAKd_Ed8mNmgTWcxfzB7j7Ra3H40TK9WIzyfbmVE7vyDrF0AxgIOk01kCORsrKCj0Rs1JJmaXP6e9MVTgNtsEVBqjdEj7MwGsSJCUIft2mBu2VJbRxjkmx6xGVwhJgVhCb4cSem-0dAR2gmEy3KKO0z0VuvG1bbn7g0_C9SXkLd61Ie4DeT6HP7ex4DlJ7USJVdOMvXYbY9-ZVL5SlCX2FBguALw7tY9pyAVBT8YtccAjaULhKFUoVQ86B0WKVMBDcSZjdA-3e2Xrti4pY2dnjeNZeageHElla3sItrGZ-Y-zjbEmmkUujZg-_sjp0ihxfGd6HRbsoaU8knbUc8LY9TyRkvQhfFIMyfA1SkFZmdSh2CBen1je0Q7j4dj6yI02ixbCoG7cBqEiGfJcrahKrTTfuuWGrTzLhGQX_K89m0xJeCoGAB-fE8dHiUkOH1aLvWiRwT3RtWZTVqDp7Z1cEIA4ud6eVfZDkaljW_apjK3HcV2-2j2YkLnVXKpKi5oimPXkmjBbuCh-8MHQocBYUjxLlUfZ5EJcsKkQ",
+  "encryptedAt": "2026-12-11T05:17:56.387Z"
+}
